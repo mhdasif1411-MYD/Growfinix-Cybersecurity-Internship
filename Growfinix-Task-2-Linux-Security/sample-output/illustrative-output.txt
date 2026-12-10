@@ -1,0 +1,17 @@
+ILLUSTRATIVE SAMPLE ONLY – NOT REAL EVIDENCE
+The following is a made-up example to explain the general shape of command output.
+Do not present it as output captured from your computer or an actual Linux environment.
+
+$ whoami
+learner
+
+$ id
+uid=1000(learner) gid=1000(learner) groups=1000(learner)
+
+$ uname -a
+Linux training-host 6.x.x #1 SMP x86_64 GNU/Linux
+
+$ ls -l example.txt
+-rw-r--r-- 1 learner learner 120 Dec 10 10:00 example.txt
+
+Your own environment will show different names, IDs, kernel versions, dates, and permissions.

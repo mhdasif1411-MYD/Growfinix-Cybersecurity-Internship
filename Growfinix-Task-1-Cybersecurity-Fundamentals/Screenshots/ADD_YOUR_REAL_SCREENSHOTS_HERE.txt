@@ -1,0 +1,11 @@
+Add your genuine screenshots to this folder.
+
+Suggested filenames:
+01-windows-security-dashboard.png
+02-virus-threat-protection.png
+03-browser-security-settings.png
+04-windows-update-status.png
+
+You may also add a screenshot of your simulated phishing analysis, if appropriate.
+
+Do not fabricate screenshots or include personal account details, passwords, recovery codes, or private notifications.

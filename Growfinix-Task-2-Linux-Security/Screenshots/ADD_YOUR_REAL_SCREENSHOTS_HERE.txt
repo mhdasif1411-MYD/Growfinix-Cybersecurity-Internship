@@ -1,0 +1,10 @@
+Add your genuine screenshots to this folder after running the commands in an authorised Linux environment.
+
+Suggested filenames:
+01-system-information.png
+02-user-groups.png
+03-file-permissions.png
+04-running-services.png
+05-audit-script-output.png
+
+Do not use sample output as screenshot evidence.
